@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-09T18:26:18Z",
+  "updated_at": "2026-12-10T18:36:11Z",
   "brands": [
     {
       "name": "NeuMotors",
@@ -574,6 +574,10 @@
       "count": 12
     },
     {
+      "name": "T-Hobby",
+      "count": 11
+    },
+    {
       "name": "ROTORGEEKS",
       "count": 10
     },
@@ -643,10 +647,6 @@
     },
     {
       "name": "Ripmax",
-      "count": 8
-    },
-    {
-      "name": "T-Hobby",
       "count": 8
     },
     {

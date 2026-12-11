@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-10T20:10:17Z",
+  "updated_at": "2026-12-11T20:15:07Z",
   "brands": [
     {
       "name": "NeuMotors",
@@ -554,6 +554,10 @@
       "count": 13
     },
     {
+      "name": "T-Hobby",
+      "count": 13
+    },
+    {
       "name": "MB",
       "count": 12
     },
@@ -572,10 +576,6 @@
     {
       "name": "Roton",
       "count": 12
-    },
-    {
-      "name": "T-Hobby",
-      "count": 11
     },
     {
       "name": "ROTORGEEKS",
